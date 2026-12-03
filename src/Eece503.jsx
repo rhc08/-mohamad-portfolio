@@ -10,6 +10,7 @@ import './eece503.css';
 
 const DOCS = '/documents/eece503i/';
 const IMG = '/images/eece503i/xiaomi-final/';
+const COVERS = '/images/eece503i/covers/'; // page 1 of each PDF
 
 /* The campaign film is hosted on YouTube (published by the team). */
 const FILM_URL = 'https://youtu.be/vGdtx6T53Qs';
@@ -411,6 +412,9 @@ function Documents() {
     <div className="c5-docs">
       {DOCUMENTS.map(d => <article className="c5-doc reveal" key={d.file}>
         <span className="c5-doc-n">{d.n}</span>
+        <button type="button" className="c5-doc-cover" onClick={() => setDoc(d)} aria-label={`Preview ${d.title}`}>
+          <img src={COVERS + d.file.replace('.pdf', '.jpg')} alt="" loading="lazy" />
+        </button>
         <div className="c5-doc-body">
           <small>{d.group} · Team of 4</small>
           <h4>{d.title}</h4>
