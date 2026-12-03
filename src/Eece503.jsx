@@ -473,13 +473,11 @@ function Individual() {
         <small>ASSIGNMENT 2 · PERSONAL BRANDING</small>
         <h4>Elevator speech</h4>
         <p>A recorded, one-minute elevator speech for a job position the student is seeking. The brief: prepared, passionate, persuasive.</p>
-        <span className="c5-pending">My recording will be added here</span>
       </article>
       <article className="c5-ind reveal">
         <small>PUBLIC SPEAKING · SALES &amp; PERSUASION</small>
         <h4>Sales pitch</h4>
         <p>An individual, recorded sales pitch of about one minute.</p>
-        <span className="c5-pending">My recording will be added here</span>
       </article>
     </div>
   </section>;
