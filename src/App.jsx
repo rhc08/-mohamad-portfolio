@@ -1,9 +1,14 @@
 import React, { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import content from './content.html?raw';
 import './styles.css';
+import Eece503 from './Eece503.jsx';
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
+  // The EECE 503I section is interactive, so it is a React component mounted into its slot in content.html.
+  const [courseSlot, setCourseSlot] = useState(null);
+  useEffect(() => { setCourseSlot(document.getElementById('eece503')); }, []);
   useEffect(() => {
     const year = document.querySelector('#year');
     if (year) year.textContent = new Date().getFullYear();
@@ -33,5 +38,8 @@ export default function App() {
     } else document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
     return () => { menu?.removeEventListener('click', toggle); links.forEach(a => a.removeEventListener('click', close)); observer?.disconnect(); };
   }, []);
-  return <div dangerouslySetInnerHTML={{ __html: content }} />;
+  return <>
+    <div dangerouslySetInnerHTML={{ __html: content }} />
+    {courseSlot && createPortal(<Eece503 />, courseSlot)}
+  </>;
 }

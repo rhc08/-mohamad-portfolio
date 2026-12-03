@@ -18,5 +18,8 @@ Run `npm run build`. In Vercel select Vite, build command `npm run build`, outpu
 - React app and interactions: `src/App.jsx`
 - Visual styles: `src/styles.css`
 - Portrait and CV: `public/assets/`
+- EECE 503I section (interactive): `src/Eece503.jsx` and `src/eece503.css`
+- EECE 503I documents: `public/documents/eece503i/`
+- EECE 503I slide images and posters: `public/images/eece503i/`
 
-This version converts the previously supplied Mohamad portfolio to a runnable React + Vite project. It does **not** claim to duplicate Rayane's exact source code or visual design, which was not supplied. Shared EECE 503I content is limited to details already documented; individual activities require confirmation.
+The EECE 503I section reuses the shared team materials (Xiaomi Lebanon final deck and campaign film, team presentations, guest-speaker session). Individual assignments are shown only as placeholders until Mohamad's own recordings are added.
