@@ -22,4 +22,4 @@ Run `npm run build`. In Vercel select Vite, build command `npm run build`, outpu
 - EECE 503I documents: `public/documents/eece503i/`
 - EECE 503I slide images and posters: `public/images/eece503i/`
 
-The EECE 503I section reuses the shared team materials (Xiaomi Lebanon final deck and campaign film, team presentations, guest-speaker session). Individual assignments are described without recordings.
+The EECE 503I section reuses the shared team materials (Xiaomi Lebanon final deck and campaign film, team presentations, guest-speaker session).

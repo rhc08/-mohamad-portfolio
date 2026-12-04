@@ -91,8 +91,7 @@ const GUEST_THEMES = [
 const INDEX = [
   { id: 'c5-xiaomi', n: '01', cat: 'Team project · Market entry', title: 'Xiaomi Lebanon', format: 'Film · 49 slides' },
   { id: 'c5-docs', n: '02', cat: 'Team presentations', title: 'Documents & decks', format: '4 PDFs' },
-  { id: 'c5-guest', n: '03', cat: 'Guest lecture · Industry', title: 'Guest speaker: Mr. Aziz Stephan', format: 'Session notes' },
-  { id: 'c5-individual', n: '04', cat: 'Individual assignments', title: 'Speaking for myself', format: 'Speech · Pitch' }
+  { id: 'c5-guest', n: '03', cat: 'Guest lecture · Industry', title: 'Guest speaker: Mr. Aziz Stephan', format: 'Session notes' }
 ];
 
 /* ---------- helpers ---------- */
@@ -459,30 +458,6 @@ function GuestSpeaker() {
   </section>;
 }
 
-/* ---------- 04 · individual work ---------- */
-
-function Individual() {
-  return <section className="c5-entry" id="c5-individual" aria-labelledby="c5-ind-title">
-    <div className="c5-entry-head reveal">
-      <span className="kicker">04 / INDIVIDUAL ASSIGNMENTS</span>
-      <h3 id="c5-ind-title">Speaking <em>for myself.</em></h3>
-      <p>Alongside the team project, EECE 503I asks each student to stand up and speak alone.</p>
-    </div>
-    <div className="c5-ind-grid">
-      <article className="c5-ind reveal">
-        <small>ASSIGNMENT 2 · PERSONAL BRANDING</small>
-        <h4>Elevator speech</h4>
-        <p>A recorded, one-minute elevator speech for a job position the student is seeking. The brief: prepared, passionate, persuasive.</p>
-      </article>
-      <article className="c5-ind reveal">
-        <small>PUBLIC SPEAKING · SALES &amp; PERSUASION</small>
-        <h4>Sales pitch</h4>
-        <p>An individual, recorded sales pitch of about one minute.</p>
-      </article>
-    </div>
-  </section>;
-}
-
 /* ---------- section ---------- */
 
 export default function Eece503() {
@@ -517,6 +492,5 @@ export default function Eece503() {
 
     <Documents />
     <GuestSpeaker />
-    <Individual />
   </div>;
 }
